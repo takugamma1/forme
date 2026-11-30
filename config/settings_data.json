@@ -127,7 +127,7 @@
       },
       "6924378244649376606": {
         "type": "shopify://apps/tryvio/blocks/tryvio-app-embed/019e5dd5-c97e-7c94-83de-c79f3d4471cf",
-        "disabled": false,
+        "disabled": true,
         "settings": {
           "product_button_position_mobile": "bottom-right",
           "product_button_position_desktop": "bottom-right",
