@@ -351,6 +351,76 @@
         "card_corner_radius": 24
       }
     },
+    "category_showcase_UjRRUH": {
+      "type": "category-showcase",
+      "blocks": {
+        "category_D7C38R": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/15c49ec488b628c35b5079dbe57e8aa3.png",
+            "icon": "",
+            "title": "Green",
+            "description": "",
+            "link": "shopify://collections/olive-green"
+          }
+        },
+        "category_fd3hei": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/d1519e7bc415292d7fa8c0df808c8fc7.png",
+            "icon": "",
+            "title": "AZURE",
+            "description": "",
+            "link": "shopify://collections/azure"
+          }
+        },
+        "category_WHBgQY": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/88c8dc8b4405dd70c79979a3ba37d779.png",
+            "icon": "",
+            "title": "vanilla",
+            "description": "",
+            "link": "shopify://collections/vanilla"
+          }
+        },
+        "category_VhTBhP": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/ef9fae2e5f397f28bad35c3ff2d5e415.png",
+            "icon": "",
+            "title": "Cloud",
+            "description": "",
+            "link": "shopify://collections/cloud"
+          }
+        },
+        "category_dNGLzA": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/f78a444fa5baa3bf306596e16b8ce44e.png",
+            "icon": "",
+            "title": "midnight",
+            "description": "",
+            "link": "shopify://collections/midnight"
+          }
+        }
+      },
+      "block_order": [
+        "category_D7C38R",
+        "category_fd3hei",
+        "category_WHBgQY",
+        "category_VhTBhP",
+        "category_dNGLzA"
+      ],
+      "name": "Color",
+      "settings": {
+        "logo_width": 56,
+        "heading": "<strong>SHOp by color</strong>",
+        "subheading": "",
+        "color_scheme": "",
+        "card_corner_radius": 24
+      }
+    },
     "instagram_feed_geRxeK": {
       "type": "instagram-feed",
       "blocks": {
@@ -456,76 +526,6 @@
         "overlay_opacity": 55,
         "autoplay": false,
         "autoplay_interval": 6
-      }
-    },
-    "category_showcase_UjRRUH": {
-      "type": "category-showcase",
-      "blocks": {
-        "category_D7C38R": {
-          "type": "category",
-          "settings": {
-            "image": "shopify://shop_images/15c49ec488b628c35b5079dbe57e8aa3.png",
-            "icon": "",
-            "title": "Green",
-            "description": "",
-            "link": "shopify://products/forme-charlie-flare-set-olive"
-          }
-        },
-        "category_fd3hei": {
-          "type": "category",
-          "settings": {
-            "image": "shopify://shop_images/d1519e7bc415292d7fa8c0df808c8fc7.png",
-            "icon": "",
-            "title": "AZURE",
-            "description": "",
-            "link": "shopify://collections/azure"
-          }
-        },
-        "category_WHBgQY": {
-          "type": "category",
-          "settings": {
-            "image": "shopify://shop_images/88c8dc8b4405dd70c79979a3ba37d779.png",
-            "icon": "",
-            "title": "vanilla",
-            "description": "",
-            "link": "shopify://collections/vanilla"
-          }
-        },
-        "category_VhTBhP": {
-          "type": "category",
-          "settings": {
-            "image": "shopify://shop_images/ef9fae2e5f397f28bad35c3ff2d5e415.png",
-            "icon": "",
-            "title": "Cloud",
-            "description": "",
-            "link": "shopify://collections/cloud"
-          }
-        },
-        "category_dNGLzA": {
-          "type": "category",
-          "settings": {
-            "image": "shopify://shop_images/f78a444fa5baa3bf306596e16b8ce44e.png",
-            "icon": "",
-            "title": "midnight",
-            "description": "",
-            "link": "shopify://collections/midnight"
-          }
-        }
-      },
-      "block_order": [
-        "category_D7C38R",
-        "category_fd3hei",
-        "category_WHBgQY",
-        "category_VhTBhP",
-        "category_dNGLzA"
-      ],
-      "name": "Color",
-      "settings": {
-        "logo_width": 56,
-        "heading": "<strong>SHOp by color</strong>",
-        "subheading": "",
-        "color_scheme": "",
-        "card_corner_radius": 24
       }
     },
     "lookbook_bento_P64W69": {
